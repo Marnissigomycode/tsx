@@ -1,0 +1,13 @@
+﻿{
+  "name": "vehicle-example",
+  "version": "1.0.0",
+  "description": "Small TS example: Vehicle interface and Car implementation",
+  "main": "dist/vehicle.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/vehicle.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
